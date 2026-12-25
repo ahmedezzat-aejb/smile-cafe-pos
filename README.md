@@ -1,203 +1,63 @@
-# نظام Smile Cafe POS
-نظام نقطة بيع متكامل للمقاهي والمطاعم
+☕ Smile Cafe POS System
 
-![Smile Cafe Logo](https://via.placeholder.com/150x150/ff6b6b/ffffff?text=Smile+Cafe)
+An integrated Point-of-Sale (POS) and Cafe Management System built with Python (Flask) and SQLite. Designed to streamline order processing, automated inventory deduction, staff shift tracking, and real-time financial reporting for cafes and restaurants.
 
-## 📋 الوصف
-نظام Smile Cafe POS هو نظام إدارة متكامل للمقاهي والمطاعم، مصمم خصيصاً لتلبية احتياجات كافيه "Smile Cafe". يوفر النظام حلولاً شاملة لإدارة الطلبات، المخزون، الموظفين، والتقارير المالية.
+✨ Core Features
 
-## ✨ المميزات الرئيسية
 
-### 🛒 نقطة البيع (POS)
-- واجهة سهلة الاستخدام للطلبات
-- دعم كامل للمنيو مع تصنيفات متعددة
-- حساب تلقائي للخدمة والضرائب
-- إدارة الطاولات والعملاء
+🛒 Point of Sale (POS) & Kitchen Display
 
-### 📦 إدارة المخزون
-- رط تلقائي للمكونات مع كل طلب
-- تنبيهات للمواد المنخفضة
-- إدارة الوصفات والمكونات
-- تقارير المخزون التفصيلية
+• Intuitive order-taking interface with categorized menus and table management.
+• Automatic calculation of service charges and taxes.
+• Dedicated Kitchen Display System (kitchen_display.html) for real-time order routing.
+• QR code menu generation (generate_qr.py) for contactless customer ordering.
 
-### 👥 إدارة الموظفين
-- تسجيل الحضور والانصراف
-- تتبع مبيعات كل موظف
-- إدارة الورديات
-- صلاحيات متعددة المستويات
+📦 Automated Inventory Management
 
-### 📊 التقارير المالية
-- تقارير المبيعات اليومية/أسبوعية/شهرية
-- تحليل الأرباح والمصروفات
-- تقارير المنتجات الأكثر مبيعاً
-- تصدير التقارير بصيغة PDF/Excel
+• Automatic ingredient deduction mapped to product recipes upon order confirmation.
+• Low-stock alerts and detailed inventory consumption logs.
 
-### 📱 الوصول عن بعد
-- لوحة تحكم للمدير عبر الهاتف
-- مراقبة حية للمبيعات
-- تعديل الأسعار من أي مكان
-- إشعارات فورية للأحداث المهمة
+👥 Staff & Access Control
 
-## 🚀 التثبيت والتشغيل
+• Multi-level role-based access control (Admin, Cashier, Waiter).
+• Employee shift tracking, attendance logging, and per-staff sales metrics.
 
-### المتطلبات الأساسية
-- Python 3.8 أو أحدث
-- نظام ويندوز/لينكس/ماك
-- متصفح ويب حديث
-- شبكة Wi-Fi للتشغيل على أجهزة متعددة
+📊 Financial Reporting & Remote Admin
 
-### خطوات التثبيت
+• Daily, weekly, and monthly sales analytics with profit/expense tracking.
+• Exportable financial reports (PDF/Excel) and mobile-friendly admin dashboard (mobile_app.html) for live monitoring.
 
-1. **克隆 المشروع**
-```bash
-git clone https://github.com/yourusername/smile-cafe-pos.git
+🏗️ Technical Architecture
+
+• Backend: Python 3.8+, Flask, SQLAlchemy
+• Database: SQLite (configurable for MySQL/PostgreSQL)
+• Frontend: HTML5, CSS3, JavaScript (Responsive Web & Mobile UI)
+إظهار الرمز
+تنزيل المخطّط البياني كملف SVG
+
+🚀 Quick Start & Installation
+
+1. Clone the repository:bash
+git clone https://github.com/ahmedezzat-aejb/smile-cafe-pos.git
 cd smile-cafe-pos
-```
-
-2. **إنشاء بيئة افتراضية**
-```bash
+يُرجى استخدام الرمز البرمجي بحذر.
+2. Create and activate a virtual environment:bash
 python -m venv venv
-# في ويندوز
+# Windows:
 venv\Scripts\activate
-# في لينكس/ماك
+# Linux / macOS:
 source venv/bin/activate
-```
 
-3. **تثبيت المكتبات**
-```bash
+3. Install dependencies:bash
 pip install -r requirements.txt
-```
 
-4. **تشغيل النظام**
-```bash
+4. Run the application:bash
 python app.py
-```
 
-5. **الوصول إلى النظام**
-- نقطة البيع: http://localhost:5000
-- لوحة التحكم: http://localhost:5000/admin
 
-## 🏗️ بنية النظام
+	• POS Interface: http://localhost:5000
+	• Admin Dashboard: http://localhost:5000/admin
 
-### الهيكل التقني
-```
-smile_cafe_pos/
-├── app.py              # الملف الرئيسي للنظام
-├── database.db         # قاعدة البيانات
-├── requirements.txt    # المكتبات المطلوبة
-├── README.md          # ملف الشرح
-├── templates/         # واجهات المستخدم
-│   ├── pos.html       # واجهة نقطة البيع
-│   └── admin.html     # لوحة التحكم
-└── static/           # الملفات الثابتة
-    ├── css/
-    │   └── style.css  # الأنماط
-    └── js/
-        └── main.js    # JavaScript
-```
+📄 License
 
-### قاعدة البيانات
-النظام يستخدم SQLAlchemy مع قاعدة بيانات SQLite للتشغيل المحلي:
-
-- **Products**: المنتجات والأسعار
-- **Inventory**: المخزون والمكونات
-- **Orders**: الطلبات والفواتير
-- **Employees**: بيانات الموظفين
-
-## 📱 استخدام النظام
-
-### للجرسونين والموظفين
-1. افتح المتصفح وادخل عنوان النظام
-2. اختر المنتجات من المنيو
-3. أدخل رقم الطاولة
-4. تأكيد الطلب
-5. سيتم خصم المكونات من المخزون تلقائياً
-
-### للمدير
-1. ادخل إلى لوحة التحكم
-2. مراقبة المبيعات والمخزون
-3. تعديل الأسعار والمنتجات
-4. عرض التقارير المالية
-5. إدارة الموظفين والورديات
-
-## 🔧 الإعدادات
-
-### تغيير المنفذ الافتراضي
-```python
-if __name__ == '__main__':
-    app.run(host='0.0.0.0', port=8080, debug=True)
-```
-
-### إعدادات قاعدة البيانات
-```python
-app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///database.db'
-# أو لقاعدة بيانات MySQL
-# app.config['SQLALCHEMY_DATABASE_URI'] = 'mysql://user:pass@localhost/smilecafe'
-```
-
-### إعدادات الخدمة
-```python
-SERVICE_CHARGE = 0.12  # 12% خدمة
-```
-
-## 🖨️ الطابعات والأجهزة
-
-### الطابعات المدعومة
-- طابعات حرارية USB
-- طابعات بلوتوث
-- طابعات الشبكة
-
-### الأجهزة الموصى بها
-- لابتوب (Core i5, 8GB RAM)
-- طابعة حرارية (58mm أو 80mm)
-- درج كاشير متوافق
-- راوتر Wi-Fi قوي
-
-## 📞 الدعم الفني
-
-### المشاكل الشائعة
-
-**النظام لا يعمل**
-- تأكد من تثبيت Python بشكل صحيح
-- تحقق من تثبيت جميع المكتبات
-- تأكد من عدم وجود برنامج آخر يستخدم المنفذ 5000
-
-**لا يمكن الوصول من أجهزة أخرى**
-- تأكد من أن جميع الأجهزة متصلة بنفس الشبكة
-- تحقق من إعدادات جدار الحماية
-- استخدم عنوان IP الخاص بالجهاز بدلاً من localhost
-
-**المخزون لا يُحدث**
-- تأكد من إعداد الوصفات للمنتجات
-- تحقق من وجود كميات كافية في المخزون
-- راجع سجلات الأخطاء في الطرفية
-
-### التواصل
-- الإيميل: support@smilecafe.com
-- الهاتف: +20 123 456 7890
-- الواتساب: +20 123 456 7890
-
-## 🔄 التحديثات
-
-### الإصدار الحالي: 1.0.0
-
-### المخطط للتحديثات القادمة
-- دعم اللغة الإنجليزية
-- تطبيق موبايل أصلي
-- ربط مع بوابات الدفع الإلكتروني
-- نظام ولاء متقدم
-- تقارير متقدمة وتحليلات
-
-## 📄 الترخيص
-هذا المشروع مرخص تحت ترخيص MIT - راجع ملف LICENSE للتفاصيل.
-
-## 🙏 الشكر والتقدير
-- فريق عمل Smile Cafe
-- جميع المستخدمين الذين ساهموا بتطوير النظام
-- مجتمع المصادر المفتوحة
-
----
-
-**Smile Cafe POS - نظام إدارة ذكي للمقاهي والمطاعم**
-
-* made with ❤️ for Smile Cafe *
+This project is licensed under the MIT License - see the LICENSE file for details.
