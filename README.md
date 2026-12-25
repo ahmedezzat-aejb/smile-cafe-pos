@@ -32,15 +32,14 @@ An integrated Point-of-Sale (POS) and Cafe Management System built with Python (
 • Backend: Python 3.8+, Flask, SQLAlchemy
 • Database: SQLite (configurable for MySQL/PostgreSQL)
 • Frontend: HTML5, CSS3, JavaScript (Responsive Web & Mobile UI)
-إظهار الرمز
-تنزيل المخطّط البياني كملف SVG
+
 
 🚀 Quick Start & Installation
 
 1. Clone the repository:bash
 git clone https://github.com/ahmedezzat-aejb/smile-cafe-pos.git
 cd smile-cafe-pos
-يُرجى استخدام الرمز البرمجي بحذر.
+
 2. Create and activate a virtual environment:bash
 python -m venv venv
 # Windows:
